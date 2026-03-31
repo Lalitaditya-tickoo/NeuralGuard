@@ -1,0 +1,37 @@
+{
+  "best_model": "Random Forest",
+  "accuracy": 1.0,
+  "classes": [
+    "Brute Force",
+    "DDoS",
+    "Malware",
+    "Normal",
+    "Port Scan"
+  ],
+  "feature_names": [
+    "duration",
+    "bytes_sent",
+    "bytes_received",
+    "packets",
+    "packet_size",
+    "flow_rate",
+    "error_rate",
+    "connection_count",
+    "syn_flag_ratio",
+    "port_diversity"
+  ],
+  "all_results": {
+    "Random Forest": {
+      "accuracy": 1.0,
+      "f1": 1.0
+    },
+    "Neural Network": {
+      "accuracy": 0.998,
+      "f1": 0.99799994999875
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.998,
+      "f1": 0.99799994999875
+    }
+  }
+}
